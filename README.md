@@ -50,8 +50,8 @@ account, no advertising and no tracking.
 2. Open **mailroom.exe**. A short set-up connects your mailbox and offers to bring your things over from Outlook.
 3. That's it. Mailroom keeps itself up to date from here. You can turn that off in Settings.
 
-**You'll need** Windows 10 or 11 (64-bit) and a mailbox that allows POP3. Mailboxes that only work
-through Microsoft 365 or Exchange won't connect.
+**You'll need** Windows 10 or 11 (64-bit) and a mailbox that allows IMAP or POP3, such as
+Gmail, Yahoo, iCloud, AOL or Fastmail. Outlook.com, Hotmail and Microsoft 365 won't connect yet.
 
 ## Good to know
 
