@@ -38,6 +38,7 @@ account, no advertising and no tracking.
 | 📥 **Moving from Outlook** | Brings over mail, folders, rules, categories, signature, contacts and calendar |
 | 🛡️ **Careful by default** | Encrypted connections only, tracking pictures blocked, and warnings for suspicious senders and links |
 | 🎨 **Themes** | Seven colours in light or dark, plus Midnight, Arctic, Forest, Sand, High contrast and Retrowave |
+| 🗄️ **Archive** | Archived mail takes up less space, is checked for damage, and still turns up in every search |
 | 🌙 **Dark mail** | Read and write in dark colours. What you send still looks normal to everyone else |
 
 <div align="center">
