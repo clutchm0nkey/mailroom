@@ -42,6 +42,11 @@ account, no advertising and no tracking.
 <div align="center">
 <img src="docs/calendar.png" width="410" alt="The calendar's week view">
 <img src="docs/retrowave.png" width="410" alt="The Retrowave theme">
+<br>
+<img src="docs/midnight.png" width="410" alt="The Midnight theme, with a starry sky">
+<img src="docs/arctic.png" width="410" alt="The Arctic theme, with a snowy mountain and glacier">
+<img src="docs/forest.png" width="410" alt="The Forest theme, with misty conifers">
+<img src="docs/sand.png" width="410" alt="The Sand theme, with dunes">
 </div>
 
 ## Getting started
