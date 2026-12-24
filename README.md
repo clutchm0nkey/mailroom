@@ -38,6 +38,7 @@ account, no advertising and no tracking.
 | 📥 **Moving from Outlook** | Brings over mail, folders, rules, categories, signature, contacts and calendar |
 | 🛡️ **Careful by default** | Encrypted connections only, tracking pictures blocked, and warnings for suspicious senders and links |
 | 🎨 **Themes** | Seven colours in light or dark, plus Midnight, Arctic, Forest, Sand, High contrast and Retrowave |
+| 🌙 **Dark mail** | Read and write in dark colours. What you send still looks normal to everyone else |
 
 <div align="center">
 <img src="docs/calendar.png" width="410" alt="The calendar's week view">
