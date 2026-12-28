@@ -33,7 +33,7 @@ account, no advertising and no tracking.
 | 📬 **Mail** | Folders, flags, categories, conversations, drafts that save themselves, and Undo |
 | 🔎 **Search** | Finds people, subjects, text and attachment names as you type. Narrow it by date, folder, file type or size |
 | ⚙️ **Rules** | Sort new mail into folders automatically |
-| 📅 **Calendar** | Day, week and month views, reminders, and meeting invites you can answer |
+| 📅 **Calendar** | Day, week and month views, reminders, and meeting invites you can answer and join |
 | 👥 **People and tasks** | Contacts, groups, due dates and follow-ups for flagged email |
 | 📥 **Moving from Outlook** | Brings over mail, folders, rules, categories, signature, contacts and calendar |
 | 🛡️ **Careful by default** | Encrypted connections only, tracking pictures blocked, and warnings for suspicious senders and links |
