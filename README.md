@@ -31,7 +31,7 @@ account, no advertising and no tracking.
 | | |
 |---|---|
 | 📬 **Mail** | Folders, flags, categories, conversations, drafts that save themselves, and Undo |
-| 🔎 **Search** | Finds people, subjects, text and attachment names as you type |
+| 🔎 **Search** | Finds people, subjects, text and attachment names as you type. Narrow it by date, folder, file type or size |
 | ⚙️ **Rules** | Sort new mail into folders automatically |
 | 📅 **Calendar** | Day, week and month views, reminders, and meeting invites you can answer |
 | 👥 **People and tasks** | Contacts, groups, due dates and follow-ups for flagged email |
